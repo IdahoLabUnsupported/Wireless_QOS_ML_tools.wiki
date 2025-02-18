@@ -8,9 +8,9 @@ We used eight Raspberry Pi 3 b+'s and one Intel NUC 12 Pro Mini with the Raspber
 
 Click on the link for the hardware setup instructions below:
 
-[Raspberry Pi](https://hpcgitlab.hpc.inl.gov/DAV/qos_ldrd/-/wikis/Pi-Setup)
+[Raspberry Pi](https://github.com/IdahoLabUnsupported/Wireless_QOS_ML_tools/wiki/Pi-Setup)
 
-[Intel Nuc](https://hpcgitlab.hpc.inl.gov/DAV/qos_ldrd/-/wikis/Intel-Nuc-Setup)
+[Intel Nuc](https://github.com/IdahoLabUnsupported/Wireless_QOS_ML_tools/wiki/Intel-Nuc-Setup)
 
 [Router](https://openwrt.org/toh/netgear/r8000)
 
