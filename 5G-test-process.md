@@ -78,7 +78,7 @@ Note: All tests should be ran from the core.
 4. Verify that the data is all copied over to the external drive.
 5. Delete all data inside **/home/fs/ldrd/data/**
 
-### [Troubleshooting](https://hpcgitlab.hpc.inl.gov/DAV/qos_ldrd/-/wikis/Troubleshooting)
+### Troubleshooting
 
 Throughout this process we have touched the following configuration files:
 
